@@ -4,7 +4,7 @@ export const SHOWROOM_CONFIG = {
   shortBrand: 'Garasi Raja',
   city: 'Pekalongan',
   region: 'Jawa Tengah',
-  address: 'Jl. Hayam Wuruk, Pekalongan Barat (titik lokasi dibagikan setelah konfirmasi jadwal)',
+  address: 'Timur Lapangan Kalijambe, Kec. Sragi, Kab. Pekalongan',
   hours: 'Selasa–Minggu, 09.00–18.00 WIB',
   whatsappNumber: '6281200000000',
   whatsappDisplay: '+62 812-0000-0000 (contoh)',

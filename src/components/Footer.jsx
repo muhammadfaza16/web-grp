@@ -40,7 +40,7 @@ export function Footer() {
               WA: {SHOWROOM_CONFIG.whatsappDisplay}
             </p>
             <p className="footer__text">
-              Ganti nomor dan alamat pada{' '}
+              Ganti nomor WhatsApp pada{' '}
               <code className="mono" style={{ fontSize: 12 }}>
                 src/data/units.js
               </code>{' '}
