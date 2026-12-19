@@ -1,0 +1,233 @@
+/*
+  Direction: Garasi 3KA — Retro-Modern RX-King Lookbook
+  Character: 90s Japanese dealer-brochure, mechanical, assertive, archival
+  World: gloss black fuel-tank lacquer (#141312), vintage showroom paper (#f1ece1),
+         racing crimson stripe (#b11e24), brushed gold trim (#b8923f), concrete studio floor
+  Typography: Barlow Condensed (display headlines, 500–600) + IBM Plex Sans (UI/body) + IBM Plex Mono (codes, prices, specs)
+  Signature: dual crimson + gold tank pinstripe, stamped catalog plate tags (NO. 01 · 3KA), crisp brochure grid borders
+*/
+
+:root {
+  /* Light brochure paper ramp */
+  --paper: #f1ece1;
+  --paper-surface: #f8f5ee;
+  --paper-raised: #e6dfd1;
+  --studio: #e9e5dc;
+
+  /* Dark lacquer tank ramp */
+  --ink: #141312;
+  --ink-surface: #1c1b19;
+  --ink-raised: #272522;
+  --ink-text: #f3eee4;
+  --ink-secondary: #b9b1a3;
+  --ink-muted: #938b7d;
+  --ink-line: rgba(243, 238, 228, 0.14);
+  --ink-line-strong: rgba(243, 238, 228, 0.28);
+
+  /* Text on paper */
+  --text-primary: #141312;
+  --text-secondary: #4a453d;
+  --text-muted: #686157;
+
+  /* Rules / borders on paper */
+  --line: rgba(20, 19, 18, 0.13);
+  --line-strong: rgba(20, 19, 18, 0.28);
+  --line-ink: #141312;
+
+  /* RX-King racing accents */
+  --crimson: #b11e24;
+  --crimson-hover: #8f161b;
+  --crimson-ink: #97171c;
+  --crimson-soft: rgba(177, 30, 36, 0.09);
+  --gold: #b8923f;
+  --gold-soft: rgba(184, 146, 63, 0.16);
+  --gold-on-dark: #d1ac5b;
+
+  /* Semantic */
+  --status-ready: #1f6444;
+  --status-ready-bg: rgba(31, 100, 68, 0.1);
+  --status-booked: #876015;
+  --status-booked-bg: rgba(184, 146, 63, 0.18);
+  --status-sold: #5f584f;
+  --status-sold-bg: rgba(20, 19, 18, 0.08);
+
+  /* Type families */
+  --font-display: 'Barlow Condensed', 'IBM Plex Sans', sans-serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing scale (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Sharp retro-modern radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+
+  /* Crisp print-offset shadows (no soft SaaS glow) */
+  --shadow-print: 4px 4px 0 rgba(20, 19, 18, 0.12);
+  --shadow-print-strong: 5px 5px 0 var(--ink);
+  --shadow-float: 0 12px 28px rgba(20, 19, 18, 0.24);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms;
+  --t-menu: 200ms;
+  --t-enter: 380ms;
+
+  /* Layout */
+  --max-w: 1320px;
+  --topbar-h: 64px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature detail: dual RX-King tank pinstripe (crimson + gold) */
+.pinstripe {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.pinstripe::before {
+  content: '';
+  display: block;
+  height: 3px;
+  background: var(--crimson);
+}
+
+.pinstripe::after {
+  content: '';
+  display: block;
+  height: 1px;
+  background: var(--gold);
+}
+
+.pinstripe--short {
+  width: 64px;
+}
+
+.pinstripe--thin::before {
+  height: 2px;
+}
+
+/* Catalog code tag */
+.plate-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.plate-tag--dark {
+  background: var(--ink-raised);
+  border-color: var(--ink-line-strong);
+  color: var(--ink-text);
+}
+
+.plate-tag--accent {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  color: #f8f5ee;
+}
+
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.enter {
+  animation: fadeRise var(--t-enter) var(--ease) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
