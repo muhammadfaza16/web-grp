@@ -1,4 +1,4 @@
-// Konfigurasi showroom — ganti nomor WhatsApp dan alamat dengan data asli sebelum publikasi.
+// Konfigurasi showroom Garasi Raja Pekalongan.
 export const SHOWROOM_CONFIG = {
   name: 'Garasi Raja Pekalongan',
   shortBrand: 'Garasi Raja',
@@ -6,8 +6,10 @@ export const SHOWROOM_CONFIG = {
   region: 'Jawa Tengah',
   address: 'Timur Lapangan Kalijambe, Kec. Sragi, Kab. Pekalongan',
   hours: 'Selasa–Minggu, 09.00–18.00 WIB',
-  whatsappNumber: '6281200000000',
-  whatsappDisplay: '+62 812-0000-0000 (contoh)',
+  whatsappNumber: '6288983214337',
+  whatsappDisplay: '0889-8321-4337',
+  whatsappSecondaryNumber: '6282326609109',
+  whatsappSecondaryDisplay: '0823-2660-9109',
   catalogDate: 'Desember 2026',
 }
 
@@ -307,6 +309,6 @@ export function formatKm(value) {
   return `${new Intl.NumberFormat('id-ID').format(value)} km`
 }
 
-export function buildWhatsAppUrl(message) {
-  return `https://wa.me/${SHOWROOM_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`
+export function buildWhatsAppUrl(message, phone = SHOWROOM_CONFIG.whatsappNumber) {
+  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`
 }

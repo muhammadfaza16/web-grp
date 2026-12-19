@@ -192,13 +192,25 @@ export function InquirySection({ onCopyText }) {
               <pre className="draft-box__pre">{draft}</pre>
               <div className="draft-box__actions">
                 <a
-                  href={buildWhatsAppUrl(draft)}
+                  href={buildWhatsAppUrl(draft, SHOWROOM_CONFIG.whatsappNumber)}
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn--accent btn--sm"
                 >
                   <MessageCircle size={14} strokeWidth={1.5} aria-hidden="true" />
-                  <span>Buka di WhatsApp</span>
+                  <span>WA 1 · {SHOWROOM_CONFIG.whatsappDisplay}</span>
+                </a>
+                <a
+                  href={buildWhatsAppUrl(
+                    draft,
+                    SHOWROOM_CONFIG.whatsappSecondaryNumber,
+                  )}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn--secondary btn--sm"
+                >
+                  <MessageCircle size={14} strokeWidth={1.5} aria-hidden="true" />
+                  <span>WA 2 · {SHOWROOM_CONFIG.whatsappSecondaryDisplay}</span>
                 </a>
                 <button
                   type="button"

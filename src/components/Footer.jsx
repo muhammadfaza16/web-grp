@@ -1,7 +1,9 @@
-import { SHOWROOM_CONFIG } from '../data/units'
+import { SHOWROOM_CONFIG, buildWhatsAppUrl } from '../data/units'
 import { BrandMark } from './BrandMark'
 
 export function Footer() {
+  const defaultMessage = `Halo ${SHOWROOM_CONFIG.name}, saya ingin menanyakan ketersediaan unit RX-King.`
+
   return (
     <footer id="kontak" className="footer">
       <div className="footer__stripe" aria-hidden="true" />
@@ -29,23 +31,35 @@ export function Footer() {
           </div>
 
           <div className="footer__col">
-            <span className="footer__heading">Lokasi & jadwal cek fisik</span>
+            <span className="footer__heading">Lokasi & jadwal kunjungan</span>
             <p className="footer__text">{SHOWROOM_CONFIG.address}</p>
             <p className="footer__text">{SHOWROOM_CONFIG.hours}</p>
           </div>
 
           <div className="footer__col">
-            <span className="footer__heading">Kontak</span>
-            <p className="footer__text mono">
-              WA: {SHOWROOM_CONFIG.whatsappDisplay}
-            </p>
-            <p className="footer__text">
-              Ganti nomor WhatsApp pada{' '}
-              <code className="mono" style={{ fontSize: 12 }}>
-                src/data/units.js
-              </code>{' '}
-              sebelum dipakai untuk jualan.
-            </p>
+            <span className="footer__heading">WhatsApp</span>
+            <a
+              href={buildWhatsAppUrl(
+                defaultMessage,
+                SHOWROOM_CONFIG.whatsappNumber,
+              )}
+              target="_blank"
+              rel="noreferrer"
+              className="footer__text footer__link mono"
+            >
+              {SHOWROOM_CONFIG.whatsappDisplay}
+            </a>
+            <a
+              href={buildWhatsAppUrl(
+                defaultMessage,
+                SHOWROOM_CONFIG.whatsappSecondaryNumber,
+              )}
+              target="_blank"
+              rel="noreferrer"
+              className="footer__text footer__link mono"
+            >
+              {SHOWROOM_CONFIG.whatsappSecondaryDisplay}
+            </a>
           </div>
         </div>
 

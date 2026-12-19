@@ -1577,6 +1577,19 @@
   color: var(--ink-secondary);
 }
 
+.footer__link {
+  display: inline-flex;
+  width: fit-content;
+  color: var(--ink-text);
+  border-bottom: 1px solid var(--ink-line-strong);
+  transition: color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+}
+
+.footer__link:hover {
+  color: var(--gold-on-dark);
+  border-bottom-color: var(--gold-on-dark);
+}
+
 .footer__bottom {
   display: flex;
   flex-wrap: wrap;
