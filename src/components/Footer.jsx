@@ -38,28 +38,19 @@ export function Footer() {
 
           <div className="footer__col">
             <span className="footer__heading">WhatsApp</span>
-            <a
-              href={buildWhatsAppUrl(
-                defaultMessage,
-                SHOWROOM_CONFIG.whatsappNumber,
-              )}
-              target="_blank"
-              rel="noreferrer"
-              className="footer__text footer__link mono"
-            >
-              {SHOWROOM_CONFIG.whatsappDisplay}
-            </a>
-            <a
-              href={buildWhatsAppUrl(
-                defaultMessage,
-                SHOWROOM_CONFIG.whatsappSecondaryNumber,
-              )}
-              target="_blank"
-              rel="noreferrer"
-              className="footer__text footer__link mono"
-            >
-              {SHOWROOM_CONFIG.whatsappSecondaryDisplay}
-            </a>
+            {SHOWROOM_CONFIG.whatsappContacts.map((contact) => (
+              <a
+                key={contact.phone}
+                href={buildWhatsAppUrl(defaultMessage, contact.phone)}
+                target="_blank"
+                rel="noreferrer"
+                className="footer__text footer__link"
+              >
+                <span>{contact.name}</span>
+                <span aria-hidden="true">·</span>
+                <span className="mono">{contact.display}</span>
+              </a>
+            ))}
           </div>
         </div>
 

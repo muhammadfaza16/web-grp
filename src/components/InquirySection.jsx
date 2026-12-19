@@ -191,27 +191,20 @@ export function InquirySection({ onCopyText }) {
             <div className="draft-box" role="status" aria-live="polite">
               <pre className="draft-box__pre">{draft}</pre>
               <div className="draft-box__actions">
-                <a
-                  href={buildWhatsAppUrl(draft, SHOWROOM_CONFIG.whatsappNumber)}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn--accent btn--sm"
-                >
-                  <MessageCircle size={14} strokeWidth={1.5} aria-hidden="true" />
-                  <span>WA 1 · {SHOWROOM_CONFIG.whatsappDisplay}</span>
-                </a>
-                <a
-                  href={buildWhatsAppUrl(
-                    draft,
-                    SHOWROOM_CONFIG.whatsappSecondaryNumber,
-                  )}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn--secondary btn--sm"
-                >
-                  <MessageCircle size={14} strokeWidth={1.5} aria-hidden="true" />
-                  <span>WA 2 · {SHOWROOM_CONFIG.whatsappSecondaryDisplay}</span>
-                </a>
+                {SHOWROOM_CONFIG.whatsappContacts.map((contact, idx) => (
+                  <a
+                    key={contact.phone}
+                    href={buildWhatsAppUrl(draft, contact.phone)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={`btn ${idx === 0 ? 'btn--accent' : 'btn--secondary'} btn--sm`}
+                  >
+                    <MessageCircle size={14} strokeWidth={1.5} aria-hidden="true" />
+                    <span>
+                      {contact.name} · {contact.display}
+                    </span>
+                  </a>
+                ))}
                 <button
                   type="button"
                   className="btn btn--secondary btn--sm"

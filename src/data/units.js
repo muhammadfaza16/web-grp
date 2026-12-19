@@ -8,8 +8,10 @@ export const SHOWROOM_CONFIG = {
   hours: 'Selasa–Minggu, 09.00–18.00 WIB',
   whatsappNumber: '6288983214337',
   whatsappDisplay: '0889-8321-4337',
-  whatsappSecondaryNumber: '6282326609109',
-  whatsappSecondaryDisplay: '0823-2660-9109',
+  whatsappContacts: [
+    { name: 'Zafran', phone: '6288983214337', display: '0889-8321-4337' },
+    { name: 'Haydar', phone: '6282326609109', display: '0823-2660-9109' },
+  ],
   catalogDate: 'Desember 2026',
 }
 
