@@ -14,7 +14,7 @@ const COMPARE_ROWS = [
   { label: 'Karburator', render: (u) => u.specs.Karburator },
   { label: 'Knalpot', render: (u) => u.specs.Knalpot },
   { label: 'Tangki & cat', render: (u) => u.specs['Tangki & cat'] },
-  { label: 'Surat-surat', render: (u) => u.specs['Kelengkapan surat'] },
+  { label: 'Dokumen', render: (u) => u.specs.Dokumen },
 ]
 
 export function CompareModal({ units, onClose, onRemove, onOpenUnit }) {

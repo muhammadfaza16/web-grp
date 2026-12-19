@@ -24,18 +24,19 @@ export function Hero({ units, onOpenUnit }) {
           </div>
 
           <h1 className="hero__title">
-            RX-King bekas,
+            Yamaha RX-King
             <br />
-            mesin dicek,
+            terverifikasi,
             <br />
-            surat tembus
+            dokumen lengkap
           </h1>
 
           <div className="pinstripe pinstripe--short" aria-hidden="true" />
 
           <p className="hero__lead">
-            Stok RX-King di Pekalongan. Kode blok, oversize piston, pajak,
-            sampai bagian yang sudah repaint kami tulis di tiap unit.
+            Katalog unit RX-King di Pekalongan dengan data teknis terperinci:
+            kode blok, ukuran oversize piston, masa pajak, dan catatan kondisi
+            fisik tiap unit.
           </p>
 
           <div className="hero__actions">
@@ -44,7 +45,7 @@ export function Hero({ units, onOpenUnit }) {
               <ArrowRight size={16} strokeWidth={1.6} aria-hidden="true" />
             </a>
             <a href="#inspeksi" className="btn btn--dark-outline btn--lg">
-              <span>Yang kami cek</span>
+              <span>Prosedur inspeksi</span>
             </a>
           </div>
 
