@@ -56,7 +56,7 @@ export function Header({ readyCount }) {
             className="btn btn--crimson"
           >
             <MessageCircle size={15} strokeWidth={1.6} aria-hidden="true" />
-            <span>Jadwalkan cek</span>
+            <span>Atur kunjungan</span>
           </a>
         </div>
 
@@ -101,7 +101,7 @@ export function Header({ readyCount }) {
           onClick={() => setOpen(false)}
         >
           <MessageCircle size={16} strokeWidth={1.6} aria-hidden="true" />
-          <span>Jadwalkan cek unit</span>
+          <span>Atur kunjungan showroom</span>
         </a>
       </div>
     </header>

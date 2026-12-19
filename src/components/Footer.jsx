@@ -12,7 +12,7 @@ export function Footer() {
             <div className="footer__brand-copy">
               <span className="footer__wordmark">{SHOWROOM_CONFIG.name}</span>
               <span className="footer__tagline">
-                Showroom Yamaha RX-King · {SHOWROOM_CONFIG.region}
+                Kurasi Yamaha RX-King · {SHOWROOM_CONFIG.region}
               </span>
             </div>
           </div>
@@ -20,11 +20,11 @@ export function Footer() {
 
         <div className="footer__grid">
           <div className="footer__col">
-            <span className="footer__heading">Profil garasi</span>
+            <span className="footer__heading">Catatan garasi</span>
             <p className="footer__text" style={{ maxWidth: '38ch' }}>
-              Melayani jual beli dan tukar tambah Yamaha RX-King di wilayah
-              Pekalongan. Informasi kode blok, ukuran oversize, status pajak,
-              serta riwayat kondisi dicantumkan pada setiap unit.
+              Ruang jual beli dan tukar tambah Yamaha RX-King di Pekalongan.
+              Kami memilih unit yang layak rawat dan menyajikan kondisinya
+              dengan angka yang presisi.
             </p>
           </div>
 
@@ -53,7 +53,7 @@ export function Footer() {
           <span>
             {SHOWROOM_CONFIG.name} · Lookbook {SHOWROOM_CONFIG.catalogDate}
           </span>
-          <span>Data unit contoh — sesuaikan dengan inventaris asli sebelum publikasi</span>
+          <span>Data unit contoh — ganti dengan inventaris asli sebelum dipublikasikan</span>
         </div>
       </div>
     </footer>

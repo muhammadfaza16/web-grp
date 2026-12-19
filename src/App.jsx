@@ -130,11 +130,11 @@ export default function App() {
           <div className="container">
             <div className="section__head">
               <div className="section__head-copy">
-                <span className="section__kicker">Katalog unit</span>
-                <h2 className="section__title">Daftar stok</h2>
+                <span className="section__kicker">Edisi Desember 2026</span>
+                <h2 className="section__title">Unit di garasi</h2>
                 <p className="section__subtitle">
-                  Harga, kode blok, jarak tempuh, dan catatan kondisi tercantum
-                  lengkap pada lembar masing-masing unit.
+                  Setiap motor hadir dengan lembar teknis sendiri — dari kode
+                  blok hingga goresan terkecil.
                 </p>
               </div>
               <div className="section__count-box">
@@ -209,7 +209,7 @@ export default function App() {
                       onChange={(e) => setSortBy(e.target.value)}
                       aria-label="Urutkan unit"
                     >
-                      <option value="featured">Urutan standar</option>
+                      <option value="featured">Urutan kurasi</option>
                       <option value="price-asc">Harga terendah</option>
                       <option value="price-desc">Harga tertinggi</option>
                       <option value="year-desc">Tahun terbaru</option>
@@ -300,14 +300,14 @@ export default function App() {
             <div className="section__head">
               <div className="section__head-copy">
                 <span className="section__kicker section__kicker--dark">
-                  Standar pemeriksaan
+                  Standar garasi
                 </span>
                 <h2 className="section__title section__title--dark">
-                  Prosedur inspeksi
+                  Empat tahap sebelum tayang
                 </h2>
                 <p className="section__subtitle section__subtitle--dark">
-                  Empat tahapan pemeriksaan wajib sebelum unit dimasukkan ke
-                  dalam katalog.
+                  Tidak ada unit yang masuk katalog tanpa lolos uji dokumen,
+                  mesin, dan jalan raya.
                 </p>
               </div>
               <div className="pinstripe pinstripe--short" aria-hidden="true" />

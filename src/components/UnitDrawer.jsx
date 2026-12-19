@@ -167,7 +167,7 @@ export function UnitDrawer({
           </section>
 
           <section className="drawer__block">
-            <h3 className="drawer__block-title">Ringkasan inspeksi</h3>
+            <h3 className="drawer__block-title">Hasil inspeksi</h3>
             <ul className="checklist">
               {unit.checklist.map((entry) => (
                 <li key={entry.item} className="checklist__item">
@@ -187,7 +187,7 @@ export function UnitDrawer({
           </section>
 
           <section className="drawer__block">
-            <h3 className="drawer__block-title">Catatan kondisi</h3>
+            <h3 className="drawer__block-title">Catatan fisik & riwayat</h3>
             <ul className="notes-list">
               {unit.notes.map((note) => (
                 <li key={note}>{note}</li>

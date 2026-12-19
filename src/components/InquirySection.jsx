@@ -58,11 +58,12 @@ export function InquirySection({ onCopyText }) {
         <div className="inquiry-info">
           <div className="section__head-copy">
             <h2 className="section__title">
-              Pencarian unit & tukar tambah
+              Titip cari & tukar tambah
             </h2>
             <p className="section__subtitle">
-              Sampaikan spesifikasi tahun dan kisaran harga yang Anda cari, atau
-              ajukan unit RX-King yang ingin dijual maupun ditukar tambah.
+              Sedang mengincar tahun atau livery tertentu? Ceritakan
+              spesifikasinya, atau ajukan RX-King lama Anda untuk penilaian
+              awal.
             </p>
           </div>
 
@@ -70,23 +71,23 @@ export function InquirySection({ onCopyText }) {
             <li>
               <ShieldCheck size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Estimasi awal diberikan berdasarkan foto mesin, kode blok,
-                tangki, dan dokumen STNK/BPKB sebelum pemeriksaan langsung.
+                Valuasi awal cukup dari foto detail mesin, blok, tangki, dan
+                kelengkapan surat — survei menyusul setelah angka disepakati.
               </span>
             </li>
             <li>
               <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Inspeksi fisik dilayani melalui janji temu di{' '}
-                {SHOWROOM_CONFIG.city} agar unit dapat dipanaskan dan diuji
-                jalan secara leluasa.
+                Kunjungan showroom di {SHOWROOM_CONFIG.city} berbasis janji temu
+                agar unit bisa dipanaskan dari dingin dan diuji tanpa terburu
+                waktu.
               </span>
             </li>
             <li>
               <Check size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Formulir hanya menyusun draf pesan untuk WhatsApp. Tidak ada
-                data pribadi yang disimpan pada server.
+                Formulir ini merangkai pesan siap kirim ke WhatsApp tanpa
+                menyimpan data Anda di mana pun.
               </span>
             </li>
           </ul>
@@ -178,10 +179,10 @@ export function InquirySection({ onCopyText }) {
 
             <div className="form-actions">
               <span className="form-note">
-                Draf pesan dapat langsung dikirim melalui WhatsApp
+                Pesan dirangkai untuk langsung dilanjutkan di WhatsApp
               </span>
               <button type="submit" className="btn btn--primary">
-                Susun pesan WhatsApp
+                Rangkai pesan WhatsApp
               </button>
             </div>
           </form>
