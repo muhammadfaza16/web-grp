@@ -58,11 +58,11 @@ export function InquirySection({ onCopyText }) {
         <div className="inquiry-info">
           <div className="section__head-copy">
             <h2 className="section__title">
-              Cari tahun tertentu atau tukar tambah
+              Cari unit lain atau tukar tambah
             </h2>
             <p className="section__subtitle">
-              Belum cocok dengan unit yang sedang tampil? Kirim kriteria Anda,
-              atau tawarkan RX-King yang ingin dijual atau ditukar tambah.
+              Kirim tahun dan budget yang dicari, atau tawarkan RX-King lama
+              Anda buat dijual maupun tukar tambah.
             </p>
           </div>
 
@@ -70,23 +70,22 @@ export function InquirySection({ onCopyText }) {
             <li>
               <ShieldCheck size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Taksiran awal dilakukan dari foto detail mesin, blok, tangki,
-                dan dokumen STNK/BPKB sebelum survei lokasi.
+                Taksiran awal dari foto mesin, blok, tangki, dan STNK/BPKB
+                sebelum kami cek ke lokasi.
               </span>
             </li>
             <li>
               <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Cek fisik unit dilayani dengan janji temu di{' '}
-                {SHOWROOM_CONFIG.city} agar unit bisa dipanaskan dan dites
-                jalan tanpa terburu-buru.
+                Cek fisik pakai janji temu di {SHOWROOM_CONFIG.city} supaya
+                motor bisa dipanaskan dan dites jalan.
               </span>
             </li>
             <li>
               <Check size={16} strokeWidth={1.5} aria-hidden="true" />
               <span>
-                Formulir ini menyiapkan ringkasan pesan siap kirim ke WhatsApp
-                tanpa menyimpan data pribadi Anda di server.
+                Form ini cuma merangkai draf pesan WhatsApp. Tidak ada data yang
+                disimpan di server.
               </span>
             </li>
           </ul>
@@ -178,10 +177,10 @@ export function InquirySection({ onCopyText }) {
 
             <div className="form-actions">
               <span className="form-note">
-                Pesan disiapkan otomatis untuk WhatsApp showroom
+                Draf pesan bisa langsung dibuka di WhatsApp
               </span>
               <button type="submit" className="btn btn--primary">
-                Siapkan pesan WhatsApp
+                Buat pesan WhatsApp
               </button>
             </div>
           </form>

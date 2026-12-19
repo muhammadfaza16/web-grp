@@ -12,7 +12,7 @@ export function Footer() {
             <div className="footer__brand-copy">
               <span className="footer__wordmark">{SHOWROOM_CONFIG.name}</span>
               <span className="footer__tagline">
-                Showroom & arsip RX-King pilihan · {SHOWROOM_CONFIG.region}
+                Showroom RX-King · {SHOWROOM_CONFIG.region}
               </span>
             </div>
           </div>
@@ -20,11 +20,10 @@ export function Footer() {
 
         <div className="footer__grid">
           <div className="footer__col">
-            <span className="footer__heading">Prinsip katalog</span>
+            <span className="footer__heading">Tentang garasi</span>
             <p className="footer__text" style={{ maxWidth: '38ch' }}>
-              Seluruh kode blok, ukuran oversize, status surat, dan catatan
-              minus ditulis terbuka agar pembeli bisa menilai unit sejak dari
-              lookbook.
+              Jual beli dan tukar tambah Yamaha RX-King area Pekalongan. Kode
+              blok, oversize, pajak, dan minus unit kami cantumkan dari awal.
             </p>
           </div>
 
@@ -53,7 +52,7 @@ export function Footer() {
           <span>
             {SHOWROOM_CONFIG.name} · Lookbook {SHOWROOM_CONFIG.catalogDate}
           </span>
-          <span>Data unit contoh untuk keperluan katalog</span>
+          <span>Data unit contoh — ganti dengan stok asli sebelum tayang</span>
         </div>
       </div>
     </footer>

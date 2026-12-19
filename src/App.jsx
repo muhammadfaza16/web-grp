@@ -130,12 +130,11 @@ export default function App() {
           <div className="container">
             <div className="section__head">
               <div className="section__head-copy">
-                <span className="section__kicker">Indeks katalog</span>
-                <h2 className="section__title">Koleksi unit</h2>
+                <span className="section__kicker">Katalog</span>
+                <h2 className="section__title">Stok unit</h2>
                 <p className="section__subtitle">
-                  Klik kartu unit untuk membuka lembar spesifikasi, checklist
-                  inspeksi, dan catatan minus. Pakai mode daftar untuk cek
-                  cepat harga dan ukuran blok.
+                  Harga, kode blok, odometer, dan minus cat tiap motor ada di
+                  lembar unitnya.
                 </p>
               </div>
               <div className="section__count-box">
@@ -210,7 +209,7 @@ export default function App() {
                       onChange={(e) => setSortBy(e.target.value)}
                       aria-label="Urutkan unit"
                     >
-                      <option value="featured">Urutan katalog</option>
+                      <option value="featured">Urutan awal</option>
                       <option value="price-asc">Harga terendah</option>
                       <option value="price-desc">Harga tertinggi</option>
                       <option value="year-desc">Tahun terbaru</option>
@@ -301,14 +300,13 @@ export default function App() {
             <div className="section__head">
               <div className="section__head-copy">
                 <span className="section__kicker section__kicker--dark">
-                  Prosedur bengkel
+                  Cek fisik
                 </span>
                 <h2 className="section__title section__title--dark">
-                  Standar inspeksi
+                  Yang kami cek
                 </h2>
                 <p className="section__subtitle section__subtitle--dark">
-                  Empat pemeriksaan wajib sebelum sebuah RX-King masuk ke
-                  lookbook ini.
+                  Empat hal wajib sebelum RX-King masuk ke stok.
                 </p>
               </div>
               <div className="pinstripe pinstripe--short" aria-hidden="true" />

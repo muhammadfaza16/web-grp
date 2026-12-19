@@ -17,26 +17,25 @@ export function Hero({ units, onOpenUnit }) {
       <div className="container hero__grid enter">
         <div className="hero__copy">
           <div className="hero__eyebrow">
-            <span className="plate-tag plate-tag--accent">Arsip 2-tak</span>
+            <span className="plate-tag plate-tag--accent">2-tak · 132 cc</span>
             <span className="hero__meta">
               {SHOWROOM_CONFIG.catalogDate} · {SHOWROOM_CONFIG.city}
             </span>
           </div>
 
           <h1 className="hero__title">
-            RX-King pilihan,
+            RX-King bekas,
             <br />
-            siap jalan dan
+            mesin dicek,
             <br />
-            surat lengkap
+            surat tembus
           </h1>
 
           <div className="pinstripe pinstripe--short" aria-hidden="true" />
 
           <p className="hero__lead">
-            Lookbook unit dengan catatan bengkel terbuka: kode blok, ukuran
-            oversize piston, kondisi pompa oli, pajak, sampai minus cat ditulis
-            apa adanya.
+            Stok RX-King di Pekalongan. Kode blok, oversize piston, pajak,
+            sampai bagian yang sudah repaint kami tulis di tiap unit.
           </p>
 
           <div className="hero__actions">
@@ -45,7 +44,7 @@ export function Hero({ units, onOpenUnit }) {
               <ArrowRight size={16} strokeWidth={1.6} aria-hidden="true" />
             </a>
             <a href="#inspeksi" className="btn btn--dark-outline btn--lg">
-              <span>Standar inspeksi</span>
+              <span>Yang kami cek</span>
             </a>
           </div>
 
